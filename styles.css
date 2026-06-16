@@ -1,11 +1,10 @@
 :root {
   color-scheme: dark;
-  --ink: #f7efe4;
-  --muted: #c8b8a5;
-  --gold: #d8a556;
-  --amber: #8f5429;
-  --charcoal: #080706;
-  --burgundy: #3a1118;
+  --ink: #eefcff;
+  --muted: #9fb9bd;
+  --green: #53f0a9;
+  --blue: #4db8ff;
+  --charcoal: #020506;
 }
 
 * {
@@ -49,16 +48,17 @@ body {
   background-image: url("assets/hero-violin.png");
   background-position: center;
   background-size: cover;
-  filter: saturate(0.92) contrast(1.05);
+  filter: grayscale(0.42) saturate(0.82) hue-rotate(144deg) brightness(0.74) contrast(1.18);
   transform: scale(1.02);
 }
 
 .hero__shade {
   z-index: -1;
   background:
-    linear-gradient(90deg, rgba(8, 7, 6, 0.9), rgba(8, 7, 6, 0.62) 44%, rgba(8, 7, 6, 0.28)),
-    radial-gradient(circle at 28% 48%, rgba(216, 165, 86, 0.2), transparent 28%),
-    linear-gradient(180deg, rgba(58, 17, 24, 0.18), rgba(8, 7, 6, 0.82));
+    linear-gradient(90deg, rgba(2, 5, 6, 0.95), rgba(2, 10, 13, 0.76) 44%, rgba(5, 28, 45, 0.38)),
+    radial-gradient(circle at 26% 48%, rgba(83, 240, 169, 0.22), transparent 29%),
+    radial-gradient(circle at 82% 22%, rgba(77, 184, 255, 0.22), transparent 30%),
+    linear-gradient(180deg, rgba(7, 27, 47, 0.2), rgba(2, 5, 6, 0.88));
 }
 
 .hero__content {
@@ -68,11 +68,12 @@ body {
 
 .eyebrow {
   margin: 0 0 1rem;
-  color: var(--gold);
+  color: var(--green);
   font-size: clamp(0.78rem, 1.4vw, 0.9rem);
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+  text-shadow: 0 0 24px rgba(83, 240, 169, 0.26);
 }
 
 h1 {
@@ -82,6 +83,7 @@ h1 {
   font-size: clamp(4rem, 11vw, 9.25rem);
   font-weight: 600;
   line-height: 0.86;
+  text-shadow: 0 18px 70px rgba(0, 0, 0, 0.62);
 }
 
 .status {
@@ -91,13 +93,15 @@ h1 {
   font-size: clamp(2rem, 5vw, 4rem);
   font-weight: 500;
   line-height: 1;
+  text-shadow: 0 0 36px rgba(77, 184, 255, 0.2);
 }
 
 .divider {
   width: min(42vw, 260px);
   height: 1px;
   margin: clamp(1.5rem, 4vw, 2.5rem) 0;
-  background: linear-gradient(90deg, var(--gold), rgba(216, 165, 86, 0));
+  background: linear-gradient(90deg, var(--green), var(--blue), rgba(77, 184, 255, 0));
+  box-shadow: 0 0 22px rgba(83, 240, 169, 0.3);
 }
 
 .note {
@@ -121,8 +125,10 @@ h1 {
 
   .hero__shade {
     background:
-      linear-gradient(180deg, rgba(8, 7, 6, 0.2), rgba(8, 7, 6, 0.84) 58%, rgba(8, 7, 6, 0.96)),
-      linear-gradient(90deg, rgba(8, 7, 6, 0.62), rgba(8, 7, 6, 0.18));
+      linear-gradient(180deg, rgba(2, 5, 6, 0.2), rgba(2, 10, 13, 0.82) 58%, rgba(2, 5, 6, 0.97)),
+      radial-gradient(circle at 24% 58%, rgba(83, 240, 169, 0.22), transparent 35%),
+      radial-gradient(circle at 82% 18%, rgba(77, 184, 255, 0.2), transparent 32%),
+      linear-gradient(90deg, rgba(2, 5, 6, 0.66), rgba(5, 28, 45, 0.24));
   }
 
   .hero__content {
