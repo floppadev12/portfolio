@@ -1,17 +1,7 @@
-{
+﻿{
   "scripts": {
+    "build": "node scripts/build-static.cjs",
     "dev": "node scripts/static-server.cjs",
-    "vite:dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "postinstall": "node scripts/patch-vite-realpath.cjs"
-  },
-  "dependencies": {
-    "@vitejs/plugin-react": "^5.2.0",
-    "vite": "^7.3.6",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
-    "lucide-react": "^0.468.0"
-  },
-  "devDependencies": {}
+    "preview": "node scripts/static-server.cjs"
+  }
 }
